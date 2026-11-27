@@ -16,7 +16,7 @@ description: |
 license: AGPL-3.0-only
 grade: stable
 confinement: strict
-website: https://github.com/ivankovic/omnidiff
+website: https://ivankovic.github.io/omnidiff/showcase/
 source-code:
   - https://github.com/ivankovic/omnidiff
   - https://github.com/sidalit/omnidiff-snap
