@@ -72,4 +72,4 @@ snapcraft pack
 
 ## License
 
-Snap packaging: [MIT](LICENSE).
+Snap packaging: [MIT](https://github.com/sidalit/omnidiff-snap/blob/main/LICENSE).
