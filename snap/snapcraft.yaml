@@ -1,6 +1,6 @@
 name: omnidiff
 base: core26
-version: '0.3.0'
+version: '0.8.0'
 title: OmniDiff
 icon: snap/gui/omnidiff.png
 summary: Compare code, pictures, archives, fonts and PDFs in your terminal
