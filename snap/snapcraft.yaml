@@ -6,13 +6,26 @@ icon: snap/gui/omnidiff.png
 summary: Compare code, pictures, archives, fonts and PDFs in your terminal
 description: |
   OmniDiff compares source code structurally and understands pictures,
-  archives, fonts, cursors, translation catalogs and PDF documents.
-  Explore changes in its interactive terminal viewer, print a text diff,
-  or produce JSON for integrations.
+  archives, fonts, cursors, translation catalogs and PDF documents. Explore
+  changes in its interactive terminal viewer, print a text diff, or produce
+  JSON for integrations.
 
-  This strictly confined snap includes Git for local repository review.
-  Files must be in accessible locations; host editors, Jujutsu and global
-  version-control configuration are not available inside the snap.
+  **Getting started**
+
+  Choose files interactively, compare two files, or print the result as text
+  or JSON:
+
+     omnidiff
+     omnidiff before.rs after.rs
+     omnidiff --headless before.rs after.rs
+     omnidiff --mode json before.rs after.rs
+
+  Press ? in the viewer for the keyboard shortcuts.
+
+  **Access**
+
+  OmniDiff can compare files and Git repositories in your home directory.
+  Editors, Jujutsu and Git settings from your system are not available to it.
 license: AGPL-3.0-only
 grade: stable
 confinement: strict
